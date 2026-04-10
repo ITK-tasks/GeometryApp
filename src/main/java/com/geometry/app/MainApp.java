@@ -1,0 +1,24 @@
+package com.geometry.app;
+
+import com.geometry.shapes.Circle;
+import com.geometry.shapes.Rectangle;
+import com.geometry.shapes.Shape;
+import com.geometry.shapes.Triangle;
+
+public class MainApp {
+    public static void main(String[] args) {
+        Circle circle = new Circle(5);
+        Rectangle rectangle = new Rectangle(4, 6);
+        Triangle triangle = new Triangle(3, 4, 5);
+        printShapeInfo("Круг", circle);
+        printShapeInfo("Прямоугольник", rectangle);
+        printShapeInfo("Треугольник", triangle);
+    }
+
+    private static void printShapeInfo(String name, Shape shape) {
+        System.out.println(name);
+        System.out.printf("  Площадь: %.2f%n", shape.getArea());
+        System.out.printf("  Периметр: %.2f%n", shape.getPerimeter());
+        System.out.println();
+    }
+}
