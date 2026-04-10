@@ -13,12 +13,15 @@ public class MainApp {
         printShapeInfo("Круг", circle);
         printShapeInfo("Прямоугольник", rectangle);
         printShapeInfo("Треугольник", triangle);
+        System.out.printf("Прямоугольник квадратный: %s %n", rectangle.isSquare());
+        System.out.printf("Диаметр круга: %.2f%n %n", circle.getDiameter());
     }
 
     private static void printShapeInfo(String name, Shape shape) {
         System.out.println(name);
         System.out.printf("  Площадь: %.2f%n", shape.getArea());
         System.out.printf("  Периметр: %.2f%n", shape.getPerimeter());
+
         System.out.println();
     }
 }
