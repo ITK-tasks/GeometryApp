@@ -4,6 +4,7 @@ import com.geometry.shapes.Circle;
 import com.geometry.shapes.Rectangle;
 import com.geometry.shapes.Shape;
 import com.geometry.shapes.Triangle;
+import com.geometry.utils.ShapeInformator;
 
 public class MainApp {
     public static void main(String[] args) {
@@ -15,6 +16,7 @@ public class MainApp {
         printShapeInfo("Треугольник", triangle);
         System.out.printf("Прямоугольник квадратный: %s %n", rectangle.isSquare());
         System.out.printf("Диаметр круга: %.2f%n %n", circle.getDiameter());
+        System.out.println(ShapeInformator.getAreaInfo(circle));
     }
 
     private static void printShapeInfo(String name, Shape shape) {
