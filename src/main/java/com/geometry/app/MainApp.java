@@ -17,6 +17,8 @@ public class MainApp {
         System.out.printf("Прямоугольник квадратный: %s %n", rectangle.isSquare());
         System.out.printf("Диаметр круга: %.2f%n %n", circle.getDiameter());
         System.out.println(ShapeInformator.getAreaInfo(circle));
+        System.out.println(ShapeInformator.getAreaRatio(circle, rectangle));
+
     }
 
     private static void printShapeInfo(String name, Shape shape) {
