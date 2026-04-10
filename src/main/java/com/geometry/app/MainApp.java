@@ -4,6 +4,8 @@ import com.geometry.shapes.Circle;
 import com.geometry.shapes.Rectangle;
 import com.geometry.shapes.Shape;
 import com.geometry.shapes.Triangle;
+import com.geometry.shapes3d.Cube;
+import com.geometry.shapes3d.Sphere;
 import com.geometry.utils.ShapeInformator;
 
 public class MainApp {
@@ -18,6 +20,10 @@ public class MainApp {
         System.out.printf("Диаметр круга: %.2f%n %n", circle.getDiameter());
         System.out.println(ShapeInformator.getAreaInfo(circle));
         System.out.println(ShapeInformator.getAreaRatio(circle, rectangle));
+        Cube cube = new Cube(5);
+        System.out.printf("Объем куба: %.2f%n", cube.getVolume());
+        Sphere sphere = new Sphere(3);
+        System.out.printf("Объем сферы: %.2f%n", sphere.getVolume());
 
     }
 
